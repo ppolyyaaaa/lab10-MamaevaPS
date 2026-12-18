@@ -1,0 +1,4 @@
+Ivanov Ivan 5
+Petrov Petr 4
+Sidorova Anna 5
+Kozlov Dmitry 3
